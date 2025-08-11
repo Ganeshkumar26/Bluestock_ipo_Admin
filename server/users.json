@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "name": "Admin",
+    "email": "admin@bluestock.com",
+    "password": "$2a$10$Nr8hhaMjKpwX.T7eO.sQ7ujJg7Yykuq9Xk4uQ.PwJI1afZwjFekz2",
+    "role": "admin",
+    "createdAt": "2025-08-10T19:11:20.461Z"
+  }
+]
